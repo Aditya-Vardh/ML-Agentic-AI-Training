@@ -1,0 +1,4 @@
+# Use Python 3.12 (CrewAI/ChromaDB are not compatible with 3.14+)
+streamlit>=1.40
+crewai>=1.15
+requests

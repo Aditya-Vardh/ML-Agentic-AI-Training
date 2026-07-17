@@ -1,0 +1,19 @@
+# What is in this file:
+# - streamlit
+# - crewai
+# - requests
+#
+# What they are for:
+# - streamlit: opens the app in the browser
+# - crewai: runs the AI agent part
+# - requests: checks Ollama and gets the model list
+#
+# How to use it:
+# 1. Install the packages:
+#    pip install -r final_requirements.txt
+# 2. Run the app:
+#    streamlit run final_app.py
+
+streamlit
+crewai
+requests
